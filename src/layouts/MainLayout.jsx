@@ -1,0 +1,21 @@
+import React from 'react';
+import { Outlet } from 'react-router-dom';
+import Sidebar from '../components/Sidebar';
+import Header from '../components/Header';
+
+const MainLayout = () => {
+    return (
+        <div className="min-h-screen bg-slate-50">
+            <Sidebar />
+            <Header />
+
+            <main className="pt-20 pb-8 px-4 md:px-8 md:ml-64 min-h-screen transition-all duration-300">
+                <div className="max-w-7xl mx-auto">
+                    <Outlet />
+                </div>
+            </main>
+        </div>
+    );
+};
+
+export default MainLayout;
